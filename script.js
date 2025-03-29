@@ -1,4 +1,5 @@
 import * as config from 'config';
+import tmi from 'https://esm.sh/tmi.js@1.8.5'; // Import tmi.js as an ES Module
 
 const chatMessages = document.getElementById('chat-messages');
 const channelInput = document.getElementById('channel-input');
@@ -121,4 +122,3 @@ channelInput.addEventListener('keypress', (event) => {
 
 // Initial connection attempt to default channel
 // connectToChannel(config.defaultChannel); // Uncomment to connect automatically on load
-
